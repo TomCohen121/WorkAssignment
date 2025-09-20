@@ -1,0 +1,5 @@
+BASE_URL = "https://demowebshop.tricentis.com"
+USER_EMAIL = "tom96cohen10@gmail.com"
+USER_FIRSTNAME = "tom"
+USER_LASTNAME = "cohen"
+USER_PASSWORD = "tomcohen"
